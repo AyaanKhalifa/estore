@@ -1,0 +1,238 @@
+/* ===== PRODUCT PAGE STYLES ===== */
+.shop-main {
+    background: #f8f9fa;
+    padding: 2rem 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.shop-hero {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.shop-hero h1 {
+    font-size: 2.2rem;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+.shop-hero p {
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+.shop-layout {
+    display: flex;
+    gap: 2rem;
+}
+
+/* Filters Sidebar */
+.filters-sidebar {
+    width: 240px;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 100px;
+}
+.filter-section {
+    margin-bottom: 1.5rem;
+}
+.category-list {
+    list-style: none;
+    padding: 0;
+}
+.category-list li {
+    margin-bottom: 0.6rem;
+}
+.category-list a {
+    display: block;
+    color: #495057;
+    text-decoration: none;
+    padding: 0.5rem;
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+.category-list a:hover,
+.category-list a.active {
+    background: #e1f0fa;
+    color: #3498db;
+    font-weight: 500;
+}
+
+/* Products Area */
+.products-area {
+    flex: 1;
+}
+.products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.products-header h2 {
+    color: #2c3e50;
+    font-size: 1.8rem;
+}
+.sort-form select {
+    padding: 0.4rem 0.8rem;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    background: white;
+}
+
+/* Product Grid */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 2rem;
+}
+
+.product-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+    position: relative;
+}
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+.badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 0.3rem 0.7rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: white;
+}
+.discount {
+    background: #ff6b00;
+}
+.sold-out {
+    background: #d1d5db;
+    color: #4b5563;
+}
+
+.product-image {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f9f9f9;
+    padding: 1rem;
+}
+.product-image img {
+    max-width: 90%;
+    max-height: 160px;
+    object-fit: contain;
+}
+
+.product-info {
+    padding: 1.2rem;
+}
+.product-info h3 {
+    font-size: 1.2rem;
+    margin: 0.4rem 0;
+    color: #2c3e50;
+    height: 2.2rem;
+    overflow: hidden;
+}
+.price-section {
+    margin: 0.6rem 0;
+}
+.original-price {
+    color: #888;
+    text-decoration: line-through;
+    font-size: 0.95rem;
+}
+.current-price {
+    font-size: 1.3rem;
+    color: #e74c3c;
+    font-weight: bold;
+}
+.stock-status {
+    font-size: 0.9rem;
+    margin: 0.4rem 0;
+}
+.in-stock { color: #27ae60; }
+.low-stock { color: #e74c3c; font-weight: bold; }
+.out-of-stock { color: #e74c3c; }
+
+.actions {
+    display: flex;
+    gap: 0.6rem;
+    margin-top: 0.8rem;
+}
+.btn-add,
+.btn-view {
+    flex: 1;
+    padding: 0.6rem;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.btn-add {
+    background: #3498db;
+    color: white;
+}
+.btn-add:hover {
+    background: #2980b9;
+}
+.btn-view {
+    background: #f1f8ff;
+    color: #3498db;
+    border: 1px solid #3498db;
+}
+.btn-view:hover {
+    background: #e1f0fa;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 3rem;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+}
+.empty-icon {
+    font-size: 3rem;
+    opacity: 0.6;
+    margin-bottom: 1rem;
+}
+.empty-state h3 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .shop-layout {
+        flex-direction: column;
+    }
+    .filters-sidebar {
+        width: 100%;
+        position: static;
+        margin-bottom: 1.5rem;
+    }
+    .products-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .products-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+}
